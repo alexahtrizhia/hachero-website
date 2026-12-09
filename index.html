@@ -60,20 +60,122 @@
         </section>
 
         <!-- Feature 2: Specialty Menu-->
-         <section class="menu" id="menu">
-            <h2>Our specialty Menu</h2>
-            <p class="sub">Handcrafted drinks and treats, made with locally sourced Amadeo coffee beans</p>
-            <div class="filters" id="menu-filters"></div>
-            <div class="menu-grid" id="menu-items"></div>
-            <noscript><p>Please enable JavaScript to view the menu.</p></noscript>
-         </section>
+  <section class="menu" id="menu">
+        <h2>Our Specialty Menu</h2>
+        <p class="sub">Handcrafted drinks and treats, made with locally sourced Amadeo coffee beans</p>
+                <input type="radio" name="menu-filter" id="f-all" checked>
+        <input type="radio" name="menu-filter" id="f-hot">
+        <input type="radio" name="menu-filter" id="f-iced">
+        <input type="radio" name="menu-filter" id="f-frappe">
+        <input type="radio" name="menu-filter" id="f-pastries">
+        <input type="radio" name="menu-filter" id="f-breakfast">
+        
+        <div class="filters">
+            <button class="btn filter active" data-filter="All">All</button>
+            <button class="btn filter" data-filter="Hot Coffee">Hot Coffee</button>
+            <button class="btn filter" data-filter="Iced Coffee">Iced Coffee</button>
+            <button class="btn filter" data-filter="Frappe">Frappe</button>
+            <button class="btn filter" data-filter="Pastries">Pastries</button>
+            <button class="btn filter" data-filter="All-Day Breakfast">All-Day Breakfast</button>
+        </div>
+
+        <div class="menu-group" data-cat="Hot Coffee">
+            <h3 class="cat-title">Hot Coffee</h3>
+            <div class="menu-grid">
+                <article class="dish">
+                    <figure class="slot"><img src="images/fog-latte.jpg" alt="Fog Latte" loading="lazy"></figure>
+                    <span class="tag">Best Seller</span><h4>Fog Latte</h4>
+                    <p>Steamed milk with espresso &amp; cloud foam</p>
+                    <div class="price">₱180</div>
+                </article>
+                <article class="dish">
+                    <figure class="slot"><img src="images/amadeo-espresso.jpg" alt="Amadeo Espresso" loading="lazy"></figure>
+                    <h4>Amadeo Espresso</h4>
+                    <p>Single-origin Amadeo, double shot</p>
+                    <div class="price">₱120</div>
+                </article>
+            </div>
+        </div>
+
+        <div class="menu-group" data-cat="Iced Coffee">
+            <h3 class="cat-title">Iced Coffee</h3>
+            <div class="menu-grid">
+                <article class="dish">
+                    <figure class="slot"><img src="images/taal-brew-cold.jpg" alt="Taal Brew Cold" loading="lazy"></figure>
+                    <span class="tag">Best Seller</span><h4>Taal Brew Cold</h4>
+                    <p>Cold brew infused with citrus zest</p>
+                    <div class="price">₱160</div>
+                </article>
+                <article class="dish">
+                    <figure class="slot"><img src="images/iced-spanish-latte.jpg" alt="Iced Spanish Latte" loading="lazy"></figure>
+                    <h4>Iced Spanish Latte</h4>
+                    <p>Espresso, milk and sweet condensed cream</p>
+                    <div class="price">₱170</div>
+                </article>
+            </div>
+        </div>
+
+        <div class="menu-group" data-cat="Frappe">
+            <h3 class="cat-title">Frappe</h3>
+            <div class="menu-grid">
+                <article class="dish">
+                    <figure class="slot"><img src="images/mocha-frappe.jpg" alt="Mocha Frappe" loading="lazy"></figure>
+                    <h4>Mocha Frappe</h4>
+                    <p>Blended coffee, chocolate and whipped cream</p>
+                    <div class="price">₱190</div>
+                </article>
+                <article class="dish">
+                    <figure class="slot"><img src="images/caramel-cloud-frappe.jpg" alt="Caramel Cloud Frappe" loading="lazy"></figure>
+                    <h4>Caramel Cloud Frappe</h4>
+                    <p>Creamy caramel with cloud foam</p>
+                    <div class="price">₱195</div>
+                </article>
+            </div>
+        </div>
+
+        <div class="menu-group" data-cat="Pastries">
+            <h3 class="cat-title">Pastries</h3>
+            <div class="menu-grid">
+                <article class="dish">
+                    <figure class="slot"><img src="images/ulap-cheesecake.jpg" alt="Ulap Cheesecake" loading="lazy"></figure>
+                    <span class="tag">Best Seller</span><h4>Ulap Cheesecake</h4>
+                    <p>Creamy cheesecake with bergamot drizzle</p>
+                    <div class="price">₱220</div>
+                </article>
+                <article class="dish">
+                    <figure class="slot"><img src="images/butter-croissant.jpg" alt="Butter Croissant" loading="lazy"></figure>
+                    <h4>Butter Croissant</h4>
+                    <p>Freshly baked, flaky and buttery</p>
+                    <div class="price">₱110</div>
+                </article>
+            </div>
+        </div>
+
+        <div class="menu-group" data-cat="All-Day Breakfast">
+            <h3 class="cat-title">All-Day Breakfast</h3>
+            <div class="menu-grid">
+                <article class="dish">
+                    <figure class="slot"><img src="images/highland-tapsilog.jpg" alt="Highland Tapsilog" loading="lazy"></figure>
+                    <h4>Highland Tapsilog</h4>
+                    <p>Beef tapa, garlic rice and egg</p>
+                    <div class="price">₱260</div>
+                </article>
+                <article class="dish">
+                    <figure class="slot"><img src="images/pancake-stack.jpg" alt="Pancake Stack" loading="lazy"></figure>
+                    <h4>Pancake Stack</h4>
+                    <p>Fluffy pancakes with maple and butter</p>
+                    <div class="price">₱230</div>
+                </article>
+            </div>
+        </div>
+    </section>
 
       <!-- Feature 3: Gallery -->
   <section class="gallery" id="gallery">
         <h2>#UlapBrewMoments</h2>
         <p class="sub">The cafe, the food and the Taal view</p>
         <div class="grid">
-            <div class="shot"><img src="images/taal-view.jpg" alt="Taal Lake view from the cafe" loading="lazy"><span>Taal View</span></div>
+            <div class="shot"><img src="images/sunset-deck.jpg" alt="Taal Lake view from the cafe" loading="lazy"><span>Taal View</span></div>
             <div class="shot"><img src="images/latte-art.jpg" alt="Latte art" loading="lazy"><span>Latte Art</span></div>
             <div class="shot"><img src="images/interior.jpg" alt="Wooden cafe interior" loading="lazy"><span>Wooden Interior</span></div>
             <div class="shot"><img src="images/sunset-deck.jpg" alt="Sunset on the view deck" loading="lazy"><span>Sunset Deck</span></div>
@@ -115,7 +217,6 @@
             <details><summary>Is parking available?</summary><p>Yes, free parking is available beside the cafe.</p></details>
             <details><summary>Do you have WiFi and power outlets?</summary><p>Yes. Free WiFi and outlets are available on the second floor for remote workers.</p></details>
             <details><summary>What are your opening hours?</summary><p>We are open daily from 7:00AM to 10:00PM.</p></details>
-            <details><summary>Can I book a table?</summary><p>Walk-ins are welcome. For groups or sunset (5PM-7PM) seats, send us a message through the contact form.</p></details>
             <details><summary>What payment methods do you accept?</summary><p>Cash, GCash, Maya and major credit cards.</p></details>
         </div>
     </section>
@@ -166,7 +267,6 @@
             </form>
         </div>
     </footer>
-    <script src="js/menu.js"></script>
     <script src="js/script.js"></script>
 </body>
 </html>
