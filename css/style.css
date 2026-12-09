@@ -30,9 +30,9 @@ nav a:hover, nav a.active { color: var(--orange); }
 .btn.outline.dark { border-color: var(--blue); color: var(--blue); }
 
 /* Hero */
-.hero { text-align: left; min-height: 480px; color: #fff; padding: 120px 50px 60px; background: linear-gradient(rgba(45,74,34,.45), rgba(58,110,165,.25)), url('../images/taal-view-hero.jpg'), linear-gradient(135deg, #3d4a50, #7e8f8a 60%, #aab8b3); background-size: cover; background-position: center; }
-.hero h1 { font-size: 48px; margin-bottom: 10px; }
-.hero p { font-size: 20px; margin-bottom: 25px; }
+.hero { text-align: left; min-height: 480px; color: #fff; padding: 120px 50px 60px; background-color: var(--green); background-image: url('../images/taal-view-hero.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat; }
+.hero h1 { font-size: 48px; margin-bottom: 10px; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+.hero p { font-size: 20px; margin-bottom: 25px; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
 .hero .btn { border-radius: 8px; margin-right: 10px; margin-bottom: 10px; }
 .location { margin-top: 20px; font-size: 13px; background: var(--green); display: inline-block; padding: 8px 14px; border-radius: 20px; }
 
