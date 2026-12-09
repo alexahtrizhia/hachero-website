@@ -20,8 +20,7 @@ function showMenu(category) {
     menuBox.innerHTML = list.map(item => `
         <article class="dish">
             <figure class="slot">
-                <img src="images/${item.image}" alt="${item.name}" loading="lazy" onerror="this.remove()">
-                <figcaption>images/${item.image}</figcaption>
+                <img src="images/${item.image}" alt="${item.name}" loading="lazy">
             </figure>
             ${item.best ? '<span class="tag">Best Seller</span>' : ""}
             <h4>${item.name}</h4>
