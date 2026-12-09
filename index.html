@@ -3,7 +3,11 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Ulap Brew</title>
+        <title>Ulap Brew | Tagaytay Coffee Shop with Taal View </title>
+        <meta name="description" content="Ulap Brew is the best cafe in Tagaytay with a Taal Lake view. Speacialty Amadeo coffee, pastries, all-day breakfast. Reserve a view-deck table online">
+        <meta name="keywords" content="Tagaytay coffee shop with Taal view, best cafe in Tagaytay, Amadeo coffee Tagaytay">
+        <meta property="og:title" content="Ulap Brew - Coffee Above The Clouds">
+        <meta property="og:description" content="Speacialty Amadeo Coffee with Taal Lake View, Tagaytay Ridge, Cavite.">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
@@ -16,41 +20,56 @@
         <header>
 
             <div class="logo">ULAP<br>BREW</div>
+            <input type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
+            <label for="menu-toggle" class="burger">&#9776;</label>
+            
             <nav>
-                <a href="#" class="active">Home</a>
-                <a href="#">About</a>
-                <a href="#">Menu</a>
-                <a href="#">Reserve</a>
-                <a href="#">Contact</a>
-                <a href="#" class="btn">Reserve</a>
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#menu">Menu</a>
+                <a href="#reserve">Reserve Table</a>
+                <a href="#shop">Pasalubong Shop</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact &amp; Location</a>
+                <a href="#blog">Blog</a>
+
             </nav>
         </header>
 
-        <!--Hero: headline, call-to-action buttons and location-->
-        <section class="hero">
+        <!-- Feature 1: Hero-->
+        <section class="hero" id="home">
             <h1>Coffee Above The Clouds</h1>
             <p>Specialty Amadeo Coffee with Taal Lake View</p>
-            <a href="#" class="btn">reserve a Table</a>
-            <a href="#" class="btn outline">View Menu</a><br>
+            <a href="#reserve" class="btn">Reserve a Table</a>
+            <a href="#menu" class="btn outline">View Menu</a><br>
             <div class="location">Tagaytay Ridge, Cavite ~ 640m above sea level</div>
         </section>
 
-        <!--Specialty Menu-->
-        <section class="menu">
-            <h2>Our Specialty Menu</h2>
-            <p>Handcrafted drinks and treats, made with locally sourced Amadeo coffee beans</p>
-            <div class="cards">
-                <div class="card"><div class="img">☕</div><h3>Fog Latte</h3>
-                    <p>Steamed milk with espresso &amp; cloud foam</p><div class="price">180 Pesos</div></div>
-                <div class="card"><div class="img">🧊</div><h3>Taal Brew Cold</h3>
-                    <p>Cold brew infused with citrus zest</p><div class="price">160 Pesos</div></div>
-                <div class="card"><div class="img">🍰 </div><h3>Ulap Cheesecake</h3>
-                    <p>Creamy cheesecake with bergamot drizzle</p><div class="price">220 Pesos</div></div>
-                <div class="card"><div class="img">🫘 </div><h3>Amadeo Beans</h3>
-                    <p>250g whole beans • single origin Amadeo</p><div class="price">450 Pesos</div></div>
-                
+        <!--About Us-->
+        <section class="about" id="about">
+            <h2>About Us</h2>
+            <div class="two-col">
+                <div>
+                    <h3>Our Story</h3>
+                    <p>Ulap Brew is a 2-storey wooden cafe with a view deck along Tagaytay-Nasugbu Road. Our mission is to give tourists and locals a memorable <em>"kapeng may tanawin"</em>experience: coffee, sunset view and the cold Tagaytay breeze. </p>
+                </div>
+                <div>
+                    <h3>Our coffee from Amadeo Farmers</h3>
+                    <p>We serve single-origin beans from Amadeo, the Coffee Capital of the Philippines, to support local Cavite coffee farmers.</p>
+                </div>
             </div>
         </section>
+
+        <!-- Feature 2: Specialty Menu-->
+         <section class="menu" id="menu">
+            <h2>Our specialty Menu</h2>
+            <p class="sub">Handcrafted drinks and treats, made with locally sourced Amadeo coffee beans</p>
+            <div class="filters" id="menu-filters"></div>
+            <div class="menu-grid" id="menu-items"></div>
+            <noscript><p>Please enable JavaScript to view the menu.</p></noscript>
+         </section>
+
+               
 
         <!--Footer: address, business hours, social links-->
         <footer>
