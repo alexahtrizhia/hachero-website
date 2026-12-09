@@ -69,7 +69,29 @@
             <noscript><p>Please enable JavaScript to view the menu.</p></noscript>
          </section>
 
-               
+         <!--Feature 3: Online Reservation System-->
+         <section class="reserve" id="reserve">
+            <h2>Reserve a Table</h2>
+            <p class="sub">Sunset view-deck tables (5PM-7PM) go fast on weekends. A confirmation email will be sent after your reservation is made.</p>
+            <form action="https://formspree.io/f/your-form-id" method="POST" class="form" id="reserve-form">
+                <label>Name <input type="text" name="name" reqquired></label>
+                <label>Email <input type="email" name="email" required></label>
+                <label>Date <input type="date" name="date" required></label>
+                <label>Time <input type="time" name="time" required></label>
+                <label>Number of Guests <input type="number" name="guests" min="1" max="20" required></label>
+                
+                <label>Table Preference
+                    <select name="table">
+                        <option value="indoor">Indoor</option>
+                        <option value="view-deck">View Deck</option>
+                    </select>
+                </label>
+
+                <p id="reserve-msg" class="msg"></p>
+                <button type="submit" class="btn">Confirm Reservation</button>
+            
+            </form>
+         </section> 
 
         <!--Footer: address, business hours, social links-->
         <footer>
