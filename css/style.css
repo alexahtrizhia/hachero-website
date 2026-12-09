@@ -107,10 +107,14 @@ footer { background: var(--blue); color: #fff; padding: 40px 50px; display: grid
 #prev, #next { padding: 8px 20px; }
 
 /* Images */
-.img, .shot { position: relative; overflow: hidden; }
-.img img, .shot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.shot span { position: relative; z-index: 1; background: rgba(0,0,0,.45); padding: 6px 14px; border-radius: 20px; font-size: 14px; }
-.shot img + span { position: absolute; bottom: 10px; left: 10px; }
+.img, .shot, .slot { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); overflow: hidden; }
+.img > *, .shot > *, .slot > * { grid-area: 1 / 1; }
+.img img, .shot img, .slot img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; }
+.ph { align-self: center; justify-self: center; }
+.shot span { z-index: 2; align-self: end; justify-self: start; margin: 10px; background: rgba(0,0,0,.45); padding: 6px 14px; border-radius: 20px; font-size: 14px; }
+.shot:not(:has(img)) span { align-self: center; justify-self: center; }
+.slot { height: 170px; border-radius: 8px; background: #e8dccb; }
+.slot figcaption { align-self: center; justify-self: center; font-size: 12px; color: var(--brown); border: 1px dashed var(--brown); padding: 4px 10px; border-radius: 20px; }
 
 
 /* Specialty Menu */
@@ -121,4 +125,5 @@ footer { background: var(--blue); color: #fff; padding: 40px 50px; display: grid
 .dish p { font-size: 13px; color: #555; }
 .slot { position: relative; height: 170px; border-radius: 8px; overflow: hidden; background: #e8dccb; display: flex; align-items: center; justify-content: center; }
 .slot img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.slot figcaption { font-size: 12px; color: var(--brown); border: 1px dashed var(--brown); padding: 4px 10px; border-radius: 20px; }
+.slot figcaption { font-size: 12px; color: var(--brown); border: 1px dashed var(--brown); padding: 4px 10px; border-radius: 20px; } 
+}
