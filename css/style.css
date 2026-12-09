@@ -9,17 +9,25 @@
 
 * {margin: 0; padding: 0; box-sizing: border-box; }
 
-body { font-family: 'Inter', 'Montserrat', sans-serif; background: var(--fog); color: #222; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', 'Montserrat', sans-serif; background: var(--fog); color: #222; line-height: 1.5; }
 h1, h2, h3, .logo { font-family: 'Playfair Display', serif; }
+section { padding: 60px 50px; text-align: center; }
+section h2 { color: var(--blue); font-size: 32px; margin-bottom: 8px; }
+.sub { color: #555; margin-bottom: 10px; }
+a { color: var(--blue); }
 
 /* Navbar */
-header {display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: #FFF; }
-.logo { font-size: 28px; font-weight: 700; letter-spacing: 4px; color: var(--blue); }
-nav { display: flex; align-items: center; gap: 28px; }
-nav a { text-decoration: none; color: #222; }
-nav a.active { color: var(--orange); }
-.btn { background: var(--orange); color: #fff; padding: 12px 28px; border-radius: 25px; text-decoration: none; display: inline-block; }
-.btn.outline { background: transparent; border: 1px solid #fff; border-radius: 8px; }
+header { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; padding: 16px 50px; background: #FFF; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+.logo { font-size: 28px; font-weight: 700; letter-spacing: 4px; color: var(--blue); line-height: 1.1; }
+nav { display: flex; align-items: center; gap: 20px; }
+nav a { text-decoration: none; color: #222; font-size: 14px; }
+nav a:hover, nav a.active { color: var(--orange); }
+#menu-toggle, .burger { display: none; }
+.btn { background: var(--orange); color: #fff; padding: 12px 28px; border-radius: 25px; text-decoration: none; display: inline-block; border: none; cursor: pointer; font: inherit; }
+.btn.blue { background: var(--blue); }
+.btn.outline { background: transparent; border: 1px solid #fff; border-radius: 8px; color: #fff; }
+.btn.outline.dark { border-color: var(--blue); color: var(--blue); }
 
 /* Hero */
 .hero { height: 420px; color: #fff; padding: 110px 50px 0; background: linear-gradient(rgba(45, 74, 34,.45), rgba(58,110,165,.25)), linear-gradient(135deg, #3d4a50, #7e8f8a 60%, #aab8b3); }
