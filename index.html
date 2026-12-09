@@ -31,10 +31,11 @@
                 <a href="#shop">Pasalubong Shop</a>
                 <a href="#gallery">Gallery</a>
                 <a href="#contact">Contact &amp; Location</a>
-                <a href="#blog">Blog</a>
 
             </nav>
         </header>
+
+        <main>
 
         <!-- Feature 1: Hero-->
         <section class="hero" id="home">
@@ -136,26 +137,36 @@
         </div>
         <button class="btn" id="prev" type="button">&larr;</button> <button class="btn" id="next" type="button">&rarr;</button>
     </section>
+    </main>
 
-        <!--Footer: address, business hours, social links-->
-        <footer>
-            <div class="footer-col">
-                <h4>Visit Us</h4>
-                <p>Tagaytay-Nasugbu Highway, Tagaytay, Cavite</p>
-                <p>Hours: 7:00am - 9:00pm Daily</p>
-            </div>
-            <div class="footer-col">
-                <h4>Follow Us</h4>
-                <a href="#">Facebook</a>
-                <a href="#">Instagram</a>
-                <a href="#">TikTok</a>
-            </div>
-            <div class="footer-col">
-                <h4>Newsletter</h4>
-                <p>Get 10% off your first online order</p>
-                <input type="email" placeholder="Your email">
-                <button class="btn"> Subscribe</button>
-            </div>
-        </footer>
-    </body>
+    <!-- Footer -->
+    <footer>
+        <div class="footer-col">
+            <h4>Visit Us</h4>
+            <p>Tagaytay-Nasugbu Hwy, Tagaytay, Cavite</p>
+            <p>Hours: 7AM-10PM Daily</p>
+        </div>
+        <div class="footer-col">
+            <h4>Follow Us</h4>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">TikTok</a>
+        </div>
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <a href="#faqs">FAQs</a>
+            <a href="#">Privacy Policy</a>
+        </div>
+        <div class="footer-col">
+            <h4>Newsletter</h4>
+            <p>Get 10% off your first online order</p>
+            <form action="https://formspree.io/f/your-form-id" method="POST" id="newsletter">
+                <input type="email" name="email" placeholder="Your email" aria-label="Your email" required>
+                <button class="btn" type="submit">Subscribe</button>
+            </form>
+        </div>
+    </footer>
+    <script src="js/menu.js"></script>
+    <script src="js/script.js"></script>
+</body>
 </html>
