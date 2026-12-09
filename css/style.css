@@ -30,11 +30,15 @@ nav a:hover, nav a.active { color: var(--orange); }
 .btn.outline.dark { border-color: var(--blue); color: var(--blue); }
 
 /* Hero */
-.hero { height: 420px; color: #fff; padding: 110px 50px 0; background: linear-gradient(rgba(45, 74, 34,.45), rgba(58,110,165,.25)), linear-gradient(135deg, #3d4a50, #7e8f8a 60%, #aab8b3); }
-.hero h1 { font-size: 48px; margin-bottom: 10px;}
+.hero { text-align: left; min-height: 480px; color: #fff; padding: 120px 50px 60px; background: linear-gradient(rgba(45,74,34,.45), rgba(58,110,165,.25)), url('../images/taal-view-hero.jpg'), linear-gradient(135deg, #3d4a50, #7e8f8a 60%, #aab8b3); background-size: cover; background-position: center; }
+.hero h1 { font-size: 48px; margin-bottom: 10px; }
 .hero p { font-size: 20px; margin-bottom: 25px; }
-.hero .btn {border-radius: 8px; margin-right: 10px; }
-.location { margin-top: 30px; font-size: 13px; background: var(--green); display: inline-block; padding: 8px 14px; border-radius: 20px; }
+.hero .btn { border-radius: 8px; margin-right: 10px; margin-bottom: 10px; }
+.location { margin-top: 20px; font-size: 13px; background: var(--green); display: inline-block; padding: 8px 14px; border-radius: 20px; }
+
+/* Shared layouts */
+.two-col { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; text-align: left; margin-top: 24px; }
+.two-col h3 { color: var(--brown); margin-bottom: 8px; }
 
 /* Menu */
 .menu {text-align: center; padding: 40px 50 px; background: var(--fog); }
