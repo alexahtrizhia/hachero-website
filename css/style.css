@@ -51,11 +51,9 @@ nav a:hover, nav a.active { color: var(--orange); }
 
 /* Forms */
 .form { display: grid; gap: 14px; max-width: 520px; margin: 24px auto 0; text-align: left; }
-.two-col .form { margin: 0; }
 .form label { font-size: 14px; font-weight: 500; display: grid; gap: 4px; }
 .form input, .form select, .form textarea { padding: 10px; border: 1px solid #ccd; border-radius: 8px; font: inherit; width: 100%; }
-.reserve, .blog { background: #fff; }
-.info-box { margin-top: 24px; background: #fff; border-left: 5px solid var(--orange); padding: 16px; border-radius: 8px; text-align: left; }
+.blog, .faqs { background: #fff; }
 
 /* Gallery */
 .gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 24px 0; }

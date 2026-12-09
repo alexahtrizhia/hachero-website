@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>Ulap Brew | Tagaytay Coffee Shop with Taal View </title>
-        <meta name="description" content="Ulap Brew is the best cafe in Tagaytay with a Taal Lake view. Speacialty Amadeo coffee, pastries, all-day breakfast. Reserve a view-deck table online">
+        <meta name="description" content="Ulap Brew is the best cafe in Tagaytay with a Taal Lake view. Speacialty Amadeo coffee, pastries, all-day breakfast.">
         <meta name="keywords" content="Tagaytay coffee shop with Taal view, best cafe in Tagaytay, Amadeo coffee Tagaytay">
         <meta property="og:title" content="Ulap Brew - Coffee Above The Clouds">
         <meta property="og:description" content="Speacialty Amadeo Coffee with Taal Lake View, Tagaytay Ridge, Cavite.">
@@ -23,28 +23,26 @@
             <input type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
             <label for="menu-toggle" class="burger">&#9776;</label>
             
-            <nav>
-                <a href="#home" class="active">Home</a>
-                <a href="#about">About Us</a>
-                <a href="#menu">Menu</a>
-                <a href="#reserve">Reserve Table</a>
-                <a href="#shop">Pasalubong Shop</a>
-                <a href="#gallery">Gallery</a>
-                <a href="#contact">Contact &amp; Location</a>
-
-            </nav>
-        </header>
+   <nav>
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact &amp; Location</a>
+            <a href="#faqs">FAQs</a>
+            <a href="#privacy">Privacy Policy</a>
+        </nav>
+    </header>
 
         <main>
 
         <!-- Feature 1: Hero-->
-        <section class="hero" id="home">
-            <h1>Coffee Above The Clouds</h1>
-            <p>Specialty Amadeo Coffee with Taal Lake View</p>
-            <a href="#reserve" class="btn">Reserve a Table</a>
-            <a href="#menu" class="btn outline">View Menu</a><br>
-            <div class="location">Tagaytay Ridge, Cavite ~ 640m above sea level</div>
-        </section>
+    <section class="hero" id="home">
+        <h1>Coffee Above The Clouds</h1>
+        <p>Specialty Amadeo Coffee with Taal Lake View</p>
+        <a href="#menu" class="btn">View Menu</a><br>
+        <div class="location">Tagaytay Ridge, Cavite ~ 640m above sea level</div>
+    </section>
 
         <!--About Us-->
         <section class="about" id="about">
@@ -70,51 +68,8 @@
             <noscript><p>Please enable JavaScript to view the menu.</p></noscript>
          </section>
 
-         <!--Feature 3: Online Reservation System-->
-         <section class="reserve" id="reserve">
-            <h2>Reserve a Table</h2>
-            <p class="sub">Sunset view-deck tables (5PM-7PM) go fast on weekends. A confirmation email will be sent after your reservation is made.</p>
-            <form action="https://formspree.io/f/your-form-id" method="POST" class="form" id="reserve-form">
-                <label>Name <input type="text" name="name" reqquired></label>
-                <label>Email <input type="email" name="email" required></label>
-                <label>Date <input type="date" name="date" required></label>
-                <label>Time <input type="time" name="time" required></label>
-                <label>Number of Guests <input type="number" name="guests" min="1" max="20" required></label>
-                
-                <label>Table Preference
-                    <select name="table">
-                        <option value="indoor">Indoor</option>
-                        <option value="view-deck">View Deck</option>
-                    </select>
-                </label>
-
-                <p id="reserve-msg" class="msg"></p>
-                <button type="submit" class="btn">Confirm Reservation</button>
-            
-            </form>
-         </section> 
-
-         <!--Feature 4: Pasalubong Shop-->
-
-         <section class="shop" id="shop">
-        <h2>Pasalubong Shop</h2>
-        <p class="sub">Take home Amadeo coffee. Pay via GCash / Maya, then choose pickup or delivery.</p>
-        <div class="cards">
-            <div class="card"><div class="img"><img src="images/beans-250g.jpg" alt="Amadeo Beans 250g" loading="lazy"></div><h4>Amadeo Beans 250g</h4>
-                <p>Whole beans, single origin Amadeo</p><div class="price">₱450</div><button class="btn add-cart" data-name="Amadeo Beans 250g" data-price="450">Add to Order</button></div>
-            <div class="card"><div class="img"><img src="images/beans-500g.jpg" alt="Amadeo Beans 500g" loading="lazy"></div><h4>Amadeo Beans 500g</h4>
-                <p>Whole beans, single origin Amadeo</p><div class="price">₱850</div><button class="btn add-cart" data-name="Amadeo Beans 500g" data-price="850">Add to Order</button></div>
-            <div class="card"><div class="img"><img src="images/ulap-mug.jpg" alt="Ulap Brew Mug" loading="lazy"></div><h4>Ulap Brew Mug</h4>
-                <p>Ceramic mug with cloud print</p><div class="price">₱350</div><button class="btn add-cart" data-name="Ulap Brew Mug" data-price="350">Add to Order</button></div>
-        </div>
-        <div class="info-box" id="cart"><h3>Your Order</h3><ul id="cart-list"><li>No items yet</li></ul><p><strong>Total: ₱<span id="cart-total">0</span></strong></p><button class="btn" id="clear-cart" type="button">Clear Order</button></div>
-        <div class="info-box">
-            <p><strong>How to order:</strong> Message us your order, send payment to our GCash/Maya number (given on confirmation), then pick up at the cafe (7AM-10PM) or request delivery.</p>
-        </div>
-    </section>
-
-      <!-- Feature 5: Gallery -->
-     <section class="gallery" id="gallery">
+      <!-- Feature 3: Gallery -->
+  <section class="gallery" id="gallery">
         <h2>#UlapBrewMoments</h2>
         <p class="sub">The cafe, the food and the Taal view</p>
         <div class="grid">
@@ -126,16 +81,61 @@
         <p><a href="#" class="btn outline dark">See our Instagram feed</a></p>
     </section>
 
-    <!-- Feature 6: Reviews (CSS scroll-snap carousel) -->
+    <!-- Feature 4: Reviews (CSS scroll-snap carousel) -->
     <section class="reviews" id="reviews">
         <h2>What Guests Say</h2>
         <div class="carousel" id="carousel">
             <blockquote>"The Taal view at sunset is unreal. Fog Latte is a must!"<cite>- Google Review</cite></blockquote>
             <blockquote>"Great wifi and outlets, perfect for working from a cafe."<cite>- Google Review</cite></blockquote>
             <blockquote>"Bought the Amadeo beans as pasalubong. Super fresh."<cite>- Instagram mention</cite></blockquote>
-            <blockquote>"Reserved online, no waiting. Highly recommended."<cite>- TikTok mention</cite></blockquote>
+            <blockquote>"Friendly staff and the best cheesecake in Tagaytay."<cite>- TikTok mention</cite></blockquote>
         </div>
         <button class="btn" id="prev" type="button">&larr;</button> <button class="btn" id="next" type="button">&rarr;</button>
+    </section>
+
+    <!--Feature 5: Contact and Location-->
+    <section class="contact" id="contact">
+        <h2>Contact &amp; Location</h2>
+        <div class="two-col">
+            <div>
+                <iframe title="Ulap Brew map" loading="lazy" src="https://www.google.com/maps?q=Tagaytay-Nasugbu+Highway+Tagaytay+Cavite&amp;output=embed"></iframe>
+                <p><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Tagaytay-Nasugbu+Highway+Tagaytay+Cavite" target="_blank" rel="noopener">Open in Google Maps</a>
+                   <a class="btn blue" href="https://waze.com/ul?q=Tagaytay-Nasugbu%20Highway%20Tagaytay&amp;navigate=yes" target="_blank" rel="noopener">Navigate with Waze</a></p>
+                <p><strong>Hours:</strong> 7:00AM - 10:00PM Daily</p>
+                <p><strong>Weather in Tagaytay:</strong> <span id="weather">Loading...</span></p>
+            </div>
+        </div>
+    </section>
+
+       <!-- FAQs -->
+    <section class="faqs" id="faqs">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq">
+            <details><summary>Is Ulap Brew pet-friendly?</summary><p>Yes, well-behaved pets are welcome at the outdoor view deck.</p></details>
+            <details><summary>Is parking available?</summary><p>Yes, free parking is available beside the cafe.</p></details>
+            <details><summary>Do you have WiFi and power outlets?</summary><p>Yes. Free WiFi and outlets are available on the second floor for remote workers.</p></details>
+            <details><summary>What are your opening hours?</summary><p>We are open daily from 7:00AM to 10:00PM.</p></details>
+            <details><summary>Can I book a table?</summary><p>Walk-ins are welcome. For groups or sunset (5PM-7PM) seats, send us a message through the contact form.</p></details>
+            <details><summary>What payment methods do you accept?</summary><p>Cash, GCash, Maya and major credit cards.</p></details>
+        </div>
+    </section>
+
+    <!-- Privacy Policy -->
+    <section class="privacy" id="privacy">
+        <h2>Privacy Policy</h2>
+        <div class="privacy-body">
+            <p><em>Last updated: December 2026</em></p>
+            <h3>Information We Collect</h3>
+            <p>We only collect the details you give us: your name, email address and message when you use our contact form, and your email when you subscribe to our newsletter.</p>
+            <h3>How We Use It</h3>
+            <p>We use your details to reply to your messages and to send promos and the 10% first-order discount. We never sell your information.</p>
+            <h3>Third-Party Services</h3>
+            <p>Our forms are processed by Formspree. This site also uses Google Maps, Google Fonts and Open-Meteo (for weather), which may receive your IP address when you load the page.</p>
+            <h3>Your Choices</h3>
+            <p>You can unsubscribe from our newsletter at any time, or ask us to delete your details by contacting us through the form above.</p>
+            <h3>Contact</h3>
+            <p>Ulap Brew, Tagaytay-Nasugbu Hwy, Tagaytay, Cavite.</p>
+        </div>
     </section>
     </main>
 
@@ -155,7 +155,7 @@
         <div class="footer-col">
             <h4>Quick Links</h4>
             <a href="#faqs">FAQs</a>
-            <a href="#">Privacy Policy</a>
+            <a href="#privacy">Privacy Policy</a>
         </div>
         <div class="footer-col">
             <h4>Newsletter</h4>
